@@ -159,12 +159,19 @@ excel-to-dashboard/
 - Chart.js（图表渲染）
 - 无需后端，纯前端运行
 
+## 🐰 示例图片
+
+<img width="3456" height="1926" alt="示例图2" src="https://github.com/user-attachments/assets/540fc73c-240f-4f2d-9c5d-379e08ebd72d" />
+<img width="3456" height="1926" alt="示例图1" src="https://github.com/user-attachments/assets/a580dc1c-0087-4c8c-97f4-c2e96278993d" />
+
+
 ## 📄 许可证
 
 MIT License
 
 ## 🤝 贡献
 
+引用了https://github.com/VoltAgent/awesome-design-md ，感谢大神的分享。
 欢迎提交 Issue 和 Pull Request！
 
 ---
